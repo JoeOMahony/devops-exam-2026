@@ -8,6 +8,6 @@ nodes:
     labels:
         mongo-data: "true"
     extraMounts:
-      - hostPath: /workspaces/multi-cont-practice/multi-component-app/data
+      - hostPath: /workspaces/devops-exam-2026/solar-system-info/data
         containerPath: /mnt/mongo-data
   - role: worker
